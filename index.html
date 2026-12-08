@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>दैनिक सुविचार</title>
+  <meta name="theme-color" content="#ff9933">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="hero">
+      <div class="sun" aria-hidden="true">
+        <div class="rays"></div>
+        <div class="orb">ॐ</div>
+      </div>
+      <h1>🙏 दैनिक सुविचार 🙏</h1>
+      <p class="sub">हर सुबह एक नया सुविचार, तिथि और सूर्योदय के साथ</p>
+    </header>
+
+    <section class="card controls">
+      <div class="field">
+        <label for="state">🗺️ राज्य</label>
+        <select id="state"></select>
+      </div>
+      <div class="field">
+        <label for="city">📍 शहर</label>
+        <select id="city"></select>
+      </div>
+      <div class="field wide">
+        <label for="date">🗓️ दिनांक</label>
+        <div class="daterow">
+          <input type="date" id="date">
+          <button class="chip" id="btnToday" type="button">आज</button>
+          <button class="chip" id="btnTomorrow" type="button">कल</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat"><span class="ico">📅</span><small>तिथि</small><b id="sTithi">—</b></div>
+      <div class="stat"><span class="ico">☀️</span><small>सूर्योदय</small><b id="sRise">—</b></div>
+      <div class="stat"><span class="ico">🌇</span><small>सूर्यास्त</small><b id="sSet">—</b></div>
+    </section>
+
+    <section class="card preview">
+      <div class="chat">
+        <div class="bubble" id="bubble"></div>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="btnNew" type="button">🔄 नया सुविचार</button>
+        <button class="btn" id="btnCopy" type="button">📋 कॉपी करें</button>
+        <button class="btn wa" id="btnWa" type="button">💬 WhatsApp पर भेजें</button>
+      </div>
+      <p class="left" id="left"></p>
+    </section>
+
+    <section class="card chog">
+      <div class="chead">
+        <h2>🕉️ चौघड़िया</h2>
+        <div class="tabs">
+          <button class="tab active" id="tabDay" type="button">☀️ दिन</button>
+          <button class="tab" id="tabNight" type="button">🌙 रात</button>
+        </div>
+      </div>
+      <p class="cvara" id="chogVara"></p>
+      <div class="cgrid" id="chogGrid"></div>
+      <div class="legend">
+        <span><i class="dot good"></i>शुभ: अमृत, शुभ, लाभ</span>
+        <span><i class="dot mid"></i>सामान्य: चर</span>
+        <span><i class="dot bad"></i>अशुभ: उद्वेग, रोग, काल</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>तिथि (सूर्योदय के समय की उदय तिथि), सूर्योदय, सूर्यास्त और चौघड़िया चुने हुए शहर के अक्षांश-देशांतर के अनुसार खगोलीय गणना से निकाले गए हैं।</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="quotes.js"></script>
+  <script src="cities.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
